@@ -2,6 +2,7 @@ Co będzie na stronie
 -	Będzie to sklep internetowy, w którym będzie można kupić rzeczy typu: gry komputerowe, książki, filmy etc.(coś typu amazon i empik)
 <br/>
 Główne funkcjonalności:
+<br/>
 -	System logowania i rejestracji
 -	Wirtualny koszyk
 -	Filtrowanie i wyszukiwanie towaru
