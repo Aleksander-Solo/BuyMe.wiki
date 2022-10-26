@@ -1,1 +1,1 @@
-Welcome to the BuyMe wiki!
+Tutaj znajduje się dokumentacja związana z aplikacją.
